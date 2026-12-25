@@ -1,0 +1,14 @@
+{
+"send_money": {"keywords": ["send money","kals","kalis","transfer money","ಕಳುಹಿಸ","ಕಳಿಸ","ಕಳ್ಸ","ಸೆಂಡ್"],
+ "en": ["Open your UPI app and unlock it.","Tap the option to pay a contact or phone number.","Choose the person. Check that the name shown is correct.","Enter the amount and read it again.","Type your PIN only inside the app. Never tell anyone.","Wait for the success message and check your history."],
+ "kn": ["ನಿಮ್ಮ UPI app ತೆರೆಯಿರಿ.","Contact ಅಥವಾ phone number ಗೆ ಹಣ ಕಳುಹಿಸುವ ಆಯ್ಕೆ ಒತ್ತಿ.","ವ್ಯಕ್ತಿಯನ್ನು ಆಯ್ಕೆ ಮಾಡಿ. ಹೆಸರು ಸರಿ ಇದೆಯಾ ನೋಡಿ.","ಮೊತ್ತ ಹಾಕಿ ಮತ್ತೊಮ್ಮೆ ಓದಿ.","PIN ಅನ್ನು app ನಲ್ಲಿ ಮಾತ್ರ ಹಾಕಿ. ಯಾರಿಗೂ ಹೇಳಬೇಡಿ.","Success message ಬರುವವರೆಗೆ ಕಾಯಿರಿ, history ನೋಡಿ."]},
+"recharge": {"keywords": ["recharge","ರೀಚಾರ್ಜ್","ರಿಚಾರ್ಜ್"],
+ "en": ["Open your payment app or your mobile company's official app.","Tap Mobile Recharge.","Enter the mobile number and check every digit.","Check the company and state.","Choose a plan. Read its price, validity and data.","Pay, typing your PIN only inside the app.","Wait for the confirmation message."],
+ "kn": ["Payment app ಅಥವಾ mobile company ಯ ಅಧಿಕೃತ app ತೆರೆಯಿರಿ.","Mobile Recharge ಒತ್ತಿ.","Mobile number ಹಾಕಿ ಎಲ್ಲಾ ಅಂಕಿ ನೋಡಿ.","Company ಮತ್ತು state ಸರಿ ಇದೆಯಾ ನೋಡಿ.","Plan ಆಯ್ಕೆ ಮಾಡಿ. ಬೆಲೆ, ಅವಧಿ, data ಓದಿ.","Pay ಮಾಡಿ. PIN ಅನ್ನು app ನಲ್ಲಿ ಮಾತ್ರ ಹಾಕಿ.","Confirmation message ಬರುವವರೆಗೆ ಕಾಯಿರಿ."]},
+"electricity_bill": {"keywords": ["electricity bill","current bill","bescom","ಕರೆಂಟ್ ಬಿಲ್"],
+ "en": ["Keep your electricity bill with you.","Open your payment app and choose Electricity.","Select your electricity board.","Enter the account ID printed on the bill.","Check the name and amount.","Pay, then save the receipt."],
+ "kn": ["ಕರೆಂಟ್ ಬಿಲ್ ಹತ್ತಿರ ಇಟ್ಟುಕೊಳ್ಳಿ.","Payment app ನಲ್ಲಿ Electricity ಆಯ್ಕೆ ಮಾಡಿ.","ನಿಮ್ಮ electricity board ಆಯ್ಕೆ ಮಾಡಿ.","ಬಿಲ್ ಮೇಲಿನ account ID ಹಾಕಿ.","ಹೆಸರು ಮತ್ತು ಮೊತ್ತ ನೋಡಿ.","Pay ಮಾಡಿ, receipt ಉಳಿಸಿ."]},
+"check_balance": {"keywords": ["check balance","bank balance","account balance","my balance","balance eshtu","ಬ್ಯಾಲೆನ್ಸ್"],
+ "en": ["Open your UPI app.","Tap Check Balance.","Choose your bank account.","Type your PIN only inside the app.","Read the balance privately and close the app."],
+ "kn": ["ನಿಮ್ಮ UPI app ತೆರೆಯಿರಿ.","Check Balance ಒತ್ತಿ.","ನಿಮ್ಮ bank account ಆಯ್ಕೆ ಮಾಡಿ.","PIN ಅನ್ನು app ನಲ್ಲಿ ಮಾತ್ರ ಹಾಕಿ.","Balance ನೋಡಿ app ಮುಚ್ಚಿ."]}
+}

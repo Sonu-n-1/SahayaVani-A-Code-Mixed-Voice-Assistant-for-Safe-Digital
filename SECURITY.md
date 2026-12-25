@@ -1,0 +1,11 @@
+# Security and privacy
+- Practice mode only: no bank, UPI or payment connection.
+- The app never asks for OTP or PIN. Long numbers are hidden in the on-screen transcript.
+- Runs on 127.0.0.1. Do not expose it publicly without login, HTTPS and rate limits.
+- Uploads are limited to 5 MB; Gradio's cached files are cleared periodically.
+- gTTS sends reply text to Google. Generated mp3 files stay in the temp folder. Use a local TTS for real users.
+- The Translate tab sends text to Google, or to MyMemory as a backup, after hiding long numbers.
+- General questions are answered by a local model. The question is also sent to online web search and, for Kannada, to a translator. Secret-like numbers are masked.
+- QR links are never opened.
+- Scam detection can miss scams and raise false alarms. "Nothing found" is not "safe".
+- Report vulnerabilities privately through GitHub Security Advisories.

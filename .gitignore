@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.env
+models/
+*.mp3
+*.wav
+private_data/
